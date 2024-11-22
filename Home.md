@@ -35,5 +35,5 @@ Reynolds Number (R<sub>e</sub>)
 >A dimensionless quantity used to predict the flow pattern of a fluid. It is the ratio between inertial and viscous forces. Flows tend to be laminar (straight) at low Reynolds numbers and turbulent at high Reynolds numbers. Turbulence tends to lead to cavitation.
 
 Mach Number (M)
-
+>A multiplier for the speed of sound (343 m/s)
 
