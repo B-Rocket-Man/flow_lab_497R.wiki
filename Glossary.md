@@ -28,6 +28,7 @@ Airfoil Camber
 Airfoil Thickness
 
 Freestream Velocity (V<sub>∞</sub>)
+>The velocity of the fluid in which an object (such as an airfoil) passes
 
 Reynolds Number (R<sub>e</sub>)
 >A dimensionless quantity used to predict the flow pattern of a fluid. It is the ratio between inertial and viscous forces. Flows tend to be laminar (straight) at low Reynolds numbers and turbulent at high Reynolds numbers. Turbulence tends to lead to cavitation.
