@@ -23,9 +23,10 @@ Airfoil Chord
 >The flat line that connects the leading and trailing edges of an airfoil.
 
 Airfoil Camber
->Asymmetry between the top and bottom of an airfoil. Positive camber is defined as convex.
+>Asymmetry between the top and bottom of an airfoil. Positive camber is defined as convex. In general, refers to max camber of an airfoil normalized by chord.
 
 Airfoil Thickness
+>Refers to max thickness of airfoil in y normalized by chord (t/c)
 
 Freestream Velocity (V<sub>∞</sub>)
 >The velocity of the fluid in which an object (such as an airfoil) passes
